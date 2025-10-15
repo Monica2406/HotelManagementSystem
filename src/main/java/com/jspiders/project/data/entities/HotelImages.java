@@ -8,10 +8,12 @@ import lombok.Data;
 @Data
 public class HotelImages {
 
-    @Id//Mark this as Primary Key
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long hotel_id; // (FK)
-    private String category;
-    private String size;
-    private String providerhref;
-}
+        @Id//Mark this as Primary Key
+        @GeneratedValue(strategy = GenerationType.IDENTITY)
+        private Long hotel_id; // (FK)
+        private String category;
+        private String size;
+        private String providerhref;
+    }
+
+
